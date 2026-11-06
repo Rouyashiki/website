@@ -1,0 +1,13 @@
+<header class="site-header shell">
+  <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="Rouyashiki — {{ .Site.Language.Label }}">
+    {{ partial "mark.html" . }}
+    <span>ROUYASHIKI</span>
+  </a>
+  <nav class="navigation" aria-label="{{ i18n "navigation" }}">
+    <a href="{{ .Site.Home.RelPermalink }}#about">{{ i18n "about" }}</a>
+    {{ range .Site.Home.Translations }}
+      <a class="language-link" href="{{ .RelPermalink }}" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}" aria-label="{{ i18n "language" }}">{{ if eq .Language.Lang "zh-cn" }}中文{{ else }}EN{{ end }}</a>
+    {{ end }}
+    <a class="github-link" href="{{ .Site.Params.github }}">GitHub {{ partial "arrow.html" . }}</a>
+  </nav>
+</header>

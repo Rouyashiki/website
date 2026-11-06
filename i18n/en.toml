@@ -1,0 +1,22 @@
+[skip]
+other = 'Skip to content'
+[navigation]
+other = 'Main navigation'
+[about]
+other = 'About'
+[taglineLead]
+other = 'Rooted in the kernel.'
+[taglineTail]
+other = 'Unbound by convention.'
+[approach]
+other = 'A shared curiosity'
+[interests]
+other = 'Fields of exploration'
+[language]
+other = 'Read in 简体中文'
+[colophon]
+other = 'Still experimenting.'
+[errorTitle]
+other = 'An unmapped address.'
+[errorDescription]
+other = 'There is nothing at this address. The way back is open.'

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1200">
+  <title>Rouyashiki — Open Graph artwork</title>
+  <style>
+    @font-face { font-family: Display; src: url('../assets/fonts/cormorant-garamond-latin.woff2'); font-weight: 500; }
+    @font-face { font-family: Mincho; src: url('../assets/fonts/noto-serif-jp-brand.woff2'); font-weight: 500; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #0b0d14; color: #eeeaf2; }
+    body { position: relative; padding: 46px 64px; font-family: Arial, sans-serif; }
+    header { display: flex; align-items: center; border-bottom: 1px solid #303340; padding-bottom: 23px; font: 14px monospace; letter-spacing: 2px; color: #a6a6b5; }
+    .brand { position: absolute; left: 64px; top: 118px; }
+    h1 { margin: 0; font: 500 152px/1.35 Mincho, serif; letter-spacing: -9px; }
+    .latin { margin: -8px 0 0; font: 500 88px/1 Display, serif; letter-spacing: -2px; color: #c6b7df; }
+    .window { position: absolute; right: 51px; top: 104px; width: 415px; height: 380px; }
+    .tagline { position: absolute; left: 65px; bottom: 68px; margin: 0; font: 500 30px/1.25 Display, serif; }
+    .tagline span { color: #c6b7df; }
+    footer { position: absolute; left: 64px; right: 64px; bottom: 27px; padding-top: 15px; display: flex; justify-content: space-between; border-top: 1px solid #303340; font: 14px monospace; letter-spacing: 1px; color: #a6a6b5; }
+    .dot { color: #deabc0; }
+  </style>
+</head>
+<body>
+  <header><span><span class="dot">■</span> ROUYASHIKI</span></header>
+  <div class="brand"><h1 lang="ja">牢屋敷</h1><p class="latin">Rouyashiki<span class="dot">.</span></p></div>
+  <img class="window" src="../assets/images/open-window.svg" alt="" width="415" height="380">
+  <p class="tagline">Rooted in the kernel.<br><span>Unbound by convention.</span></p>
+  <footer><span>ANDROID · LINUX · NATIVE</span><span>rouyashiki.org</span></footer>
+</body>
+</html>

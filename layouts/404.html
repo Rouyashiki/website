@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ .Language.Locale }}">
+  <head>{{ partial "head.html" . }}</head>
+  <body>
+    <a class="skip-link" href="#main">{{ i18n "skip" }}</a>
+    {{ partial "header.html" . }}
+    <main class="error-page shell" id="main">
+      <p class="eyebrow">404 / ADDRESS NOT FOUND</p>
+      <h1>{{ i18n "errorTitle" }}</h1>
+      <p>{{ i18n "errorDescription" }}</p>
+      <div class="error-links"><a class="text-link" href="/" lang="en">English home {{ partial "arrow.html" . }}</a><a class="text-link" href="/zh-cn/" lang="zh-CN">返回中文首页 {{ partial "arrow.html" . }}</a></div>
+    </main>
+    {{ partial "footer.html" . }}
+  </body>
+</html>

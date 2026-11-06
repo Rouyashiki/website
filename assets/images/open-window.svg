@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 420" fill="none" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="window-hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="m0 7 7-7" stroke="#C6B7DF" stroke-opacity=".09" stroke-width=".6"/>
+    </pattern>
+  </defs>
+  <path d="M75 52h292v300H75z" fill="#10131E"/>
+  <path d="M75 52h292v300H75z" fill="url(#window-hatch)"/>
+  <path d="M110 23h286v304h-83M110 23v304h136" stroke="#303340"/>
+  <path d="M75 52h292v242M75 52v300h171" stroke="#C6B7DF" stroke-opacity=".65"/>
+  <path d="M91 68h260v222M91 68v268h151" stroke="#C6B7DF" stroke-opacity=".17"/>
+  <path d="M148 52v300m73-300v300m73-300v220M75 127h292M75 202h292M75 277h170" stroke="#C6B7DF" stroke-opacity=".28"/>
+  <path d="M148 127h73v75h-73z" fill="#C6B7DF" fill-opacity=".035"/>
+  <path d="M294 52h73v75h-73z" fill="#C6B7DF" fill-opacity=".05"/>
+  <path d="m295 279 72 15-40 76-72-15z" fill="#151724" stroke="#DEABC0" stroke-opacity=".8"/>
+  <path d="m295 279-40 76m76-69-40 76" stroke="#DEABC0" stroke-opacity=".35"/>
+  <path d="m247 352 8 3m112-61 11-22" stroke="#DEABC0"/>
+  <path d="M32 52h15m-7.5-7.5v15M367 14v15m-7.5-7.5h15M392 352h15m-7.5-7.5v15" stroke="#A6A6B5" stroke-opacity=".55"/>
+  <path d="M75 384h145m123 0h24M75 380v8m292-8v8M432 52v202m-4-202h8m-8 202h8" stroke="#303340"/>
+  <circle cx="221" cy="202" r="3" fill="#DEABC0"/>
+  <path d="M221 202h37" stroke="#DEABC0" stroke-opacity=".5"/>
+  <path d="M49 100v218" stroke="#303340" stroke-dasharray="2 6"/>
+  <path d="M247 384h62" stroke="#DEABC0" stroke-opacity=".6"/>
+</svg>

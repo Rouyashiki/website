@@ -1,0 +1,22 @@
+[skip]
+other = '跳至主要内容'
+[navigation]
+other = '主导航'
+[about]
+other = '关于'
+[taglineLead]
+other = '根植内核，'
+[taglineTail]
+other = '不囿成规。'
+[approach]
+other = '因好奇而相聚'
+[interests]
+other = '探索的领域'
+[language]
+other = 'Read in English'
+[colophon]
+other = '仍在实验。'
+[errorTitle]
+other = '尚未映射的地址。'
+[errorDescription]
+other = '这里没有对应的页面。回去的路依然敞开。'
