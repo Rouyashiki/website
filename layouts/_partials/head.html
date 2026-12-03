@@ -12,10 +12,14 @@
   {{ $canonical := printf "%s%s" .Site.Params.canonicalOrigin .RelPermalink }}
   <link rel="canonical" href="{{ $canonical }}">
   <meta property="og:url" content="{{ $canonical }}">
-  {{ range .AllTranslations }}
-    <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ printf "%s%s" .Site.Params.canonicalOrigin .RelPermalink }}">
+  {{ if gt (len .AllTranslations) 1 }}
+    {{ range .AllTranslations }}
+      <link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ printf "%s%s" .Site.Params.canonicalOrigin .RelPermalink }}">
+    {{ end }}
+    {{ with index (where .AllTranslations "Language.Lang" "en") 0 }}
+      <link rel="alternate" hreflang="x-default" href="{{ printf "%s%s" .Site.Params.canonicalOrigin .RelPermalink }}">
+    {{ end }}
   {{ end }}
-  <link rel="alternate" hreflang="x-default" href="{{ .Site.Params.canonicalOrigin }}/">
 {{ end }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
@@ -24,7 +28,9 @@
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:locale" content="{{ if eq .Language.Lang "zh-cn" }}zh_CN{{ else }}en_US{{ end }}">
-<meta property="og:locale:alternate" content="{{ if eq .Language.Lang "zh-cn" }}en_US{{ else }}zh_CN{{ end }}">
+{{ if gt (len .AllTranslations) 1 }}
+  <meta property="og:locale:alternate" content="{{ if eq .Language.Lang "zh-cn" }}en_US{{ else }}zh_CN{{ end }}">
+{{ end }}
 <meta property="og:image" content="{{ .Site.Params.canonicalOrigin }}/images/rouyashiki-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">

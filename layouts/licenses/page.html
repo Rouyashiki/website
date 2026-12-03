@@ -1,0 +1,67 @@
+{{ define "main" }}
+  <article class="license-doc shell" aria-labelledby="license-title">
+    <nav class="license-breadcrumb" aria-label="License navigation">
+      <a class="license-back" href="/licenses/">← All licenses</a>
+      {{ with .Parent }}
+        <div class="license-switcher" aria-label="License versions">
+          {{ range .RegularPages.ByWeight }}
+            {{ if eq .RelPermalink $.RelPermalink }}
+              <span class="license-switch is-current" aria-current="page">{{ .Params.licenseId }}</span>
+            {{ else }}
+              <a class="license-switch" href="{{ .RelPermalink }}">{{ .Params.licenseId }}</a>
+            {{ end }}
+          {{ end }}
+        </div>
+      {{ end }}
+    </nav>
+
+    <header class="license-header">
+      <p class="eyebrow">{{ .Params.versionLine }}</p>
+      <h1 id="license-title">{{ .Params.shortName }}<span class="heading-dot" aria-hidden="true">.</span></h1>
+      <p class="license-fulltitle">{{ .Params.fullTitle }}</p>
+      <div class="license-meta-bar">
+        <div class="license-meta-lines">
+          <p>{{ .Params.copyright }} · <a href="{{ .Params.siteUrl }}">{{ .Params.siteUrl }}</a></p>
+          <p class="license-dedication">{{ .Params.dedication }}</p>
+        </div>
+        <div class="license-actions">
+          <a class="text-link" href="{{ .Params.txtPath }}">Plain text ({{ .Params.licenseId }}.txt) {{ partial "arrow.html" . }}</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="license-section" aria-labelledby="terms-heading">
+      <h2 id="terms-heading" class="eyebrow license-section-heading">TERMS AND CONDITIONS FOR COPYING, DISTRIBUTION AND MODIFICATION</h2>
+      <ol class="license-clauses" start="0">
+        {{ range $index, $clause := .Params.terms }}
+          <li class="license-clause">
+            <span class="license-clause-num" aria-hidden="true">{{ $index }}.</span>
+            <p>{{ $clause }}</p>
+          </li>
+        {{ end }}
+      </ol>
+    </section>
+
+    <section class="license-section" aria-labelledby="guidelines-heading">
+      <h2 id="guidelines-heading" class="eyebrow license-section-heading">NON-BINDING COMMUNITY GUIDELINES</h2>
+      <ul class="license-guidelines">
+        {{ range .Params.guidelines }}
+          <li>{{ . }}</li>
+        {{ end }}
+      </ul>
+    </section>
+
+    <footer class="license-signoff">
+      <div class="license-signature">
+        <p class="eyebrow">Signed,</p>
+        <p class="license-signer">Rouyashiki</p>
+        <p class="license-signer-meta"><a href="{{ .Params.siteUrl }}">{{ .Params.siteUrl }}</a> · {{ .Params.signedDate }}</p>
+        <p class="license-tribute">{{ .Params.tribute }}</p>
+      </div>
+      <div class="license-ending">
+        <p class="eyebrow">END OF TERMS AND CONDITIONS</p>
+        <p class="license-closing-note">{{ .Params.closingNote }}</p>
+      </div>
+    </footer>
+  </article>
+{{ end }}

@@ -3,6 +3,7 @@ title = 'Rouyashiki | 牢屋敷'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 disableDefaultSiteRedirect = true
+disablePathToLower = true
 disableKinds = ['taxonomy', 'term', 'rss']
 enableRobotsTXT = true
 timeZone = 'Asia/Shanghai'

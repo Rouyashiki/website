@@ -1,0 +1,35 @@
+{{ define "main" }}
+  <section class="licenses-index shell" aria-labelledby="licenses-title">
+    <div class="licenses-head">
+      <div class="licenses-title-block">
+        <p class="eyebrow section-label"><span>00</span> ROUYASHIKI / LICENSES</p>
+        <h1 id="licenses-title">Licenses<span class="heading-dot" aria-hidden="true">.</span></h1>
+      </div>
+      <div class="licenses-lead">
+        <p class="licenses-lead-primary">{{ .Params.lead }}</p>
+        <p class="licenses-lead-note">{{ .Params.intro }}</p>
+      </div>
+    </div>
+
+    <ol class="license-entries" aria-label="Published licenses">
+      {{ range $index, $page := .RegularPages.ByWeight }}
+        <li class="license-entry">
+          <div class="license-entry-meta">
+            <span class="license-entry-code">{{ printf "%02d" (add $index 1) }}</span>
+            <p class="eyebrow">{{ $page.Params.version }} · {{ $page.Params.signedDate }}</p>
+            <p class="license-entry-tag">{{ $page.Params.editionTag }}</p>
+          </div>
+          <div class="license-entry-body">
+            <h2><a href="{{ $page.RelPermalink }}">{{ $page.Params.licenseId }}</a></h2>
+            <p class="license-entry-fullname">{{ $page.Params.fullTitle }}</p>
+            <p class="license-entry-summary">{{ $page.Params.summary }}</p>
+            <div class="license-entry-links">
+              <a class="text-link" href="{{ $page.RelPermalink }}">Read HTML ({{ $page.Params.licenseId }}.html) {{ partial "arrow.html" $page }}</a>
+              <a class="text-link text-link-muted" href="{{ $page.Params.txtPath }}">Plain text ({{ $page.Params.licenseId }}.txt) {{ partial "arrow.html" $page }}</a>
+            </div>
+          </div>
+        </li>
+      {{ end }}
+    </ol>
+  </section>
+{{ end }}
